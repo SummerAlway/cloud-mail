@@ -3,12 +3,16 @@ main = "src/index.ts"
 compatibility_date = "2026-12-07"
 compatibility_flags = ["nodejs_als"]
 
+routes = [
+	{ pattern = "mail.184208.xyz", custom_domain = true }
+]
+
 [observability]
 enabled = true
 
 [[d1_databases]]
 binding = "db"
-database_name = "cloud-mail"
+database_name = "cloud-mail-db"
 database_id = "${D1_DATABASE_ID}"
 
 [[kv_namespaces]]
